@@ -1,4 +1,6 @@
-# Upwork Technical Support AI Bot (RAG) & Physics Sandbox
+# RAG Document Q&A Bot
+
+*Upwork Technical Support AI Bot (RAG), with an experimental Physics Sandbox mode.*
 
 A premium, reality-grounded AI RAG (Retrieval-Augmented Generation) assistant developed as part of the evaluation for the **Associate AI Developer** role at **ProAnalyst**.
 
